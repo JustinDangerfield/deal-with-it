@@ -1,0 +1,14 @@
+{
+  "name": "deal-with-it",
+  "version": "1.0.0",
+  "description": "Simple hosted multiplayer card game inspired by classic color-matching games.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.3"
+  }
+}
